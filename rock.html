@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="Rock.css" />
+    <title>Game</title>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Your -->
+      <img src="" id="mID" />
+
+      <!-- Either computer or you -->
+
+        <p id="final">Winner : </p>
+
+
+      <!-- Computer -->
+      <img src="" id="cID" />
+    </div>
+
+    <div class="btn-container">
+      <!-- <button onclick="Next" class="btn">Next</button> -->
+    </div>
+
+
+
+    <div class="choice-section">
+        
+      <button href="#">
+        <img
+          src="images/rock-paper-scissors-rock.jpeg"
+          class="img1"
+          onclick="gameStart(1)"
+          alt="Rock"
+        />
+      </button>
+      <button href="#">
+        <img
+          src="images/rock-paper-scissors-paper.jpeg"
+          class="img1"
+          onclick="gameStart(2)"
+          alt="Scissor"
+        />
+      </button>
+      <button href="#">
+        <img
+          src="images/rock-paper-scissors-scissors.jpeg"
+          class="img1"
+          onclick="gameStart(3)"
+          alt="Paper"
+        />
+      </button>
+    </div>
+
+    <script src="rock.js"></script>
+  </body>
+</html>
